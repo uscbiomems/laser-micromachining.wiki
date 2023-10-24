@@ -7,3 +7,5 @@ Once upon a time a bug prevented execution from OptecCad so below is a recipe to
 **Demag:** 16.8x  
 
 Set xy motion speed to 0.1 mm/s, turn on free run, drive outline. Set focus on bottom of trench after each pass.
+
+This same recipe was applied to 125 and 250 µm PET. Number of passes varied.
