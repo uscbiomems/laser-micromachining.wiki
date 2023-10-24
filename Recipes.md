@@ -1,12 +1,13 @@
 Here you may find a set of parameters for your process, or at least a starting point from which you can develop a recipe for your particular case. 
 
-_If you develop a new recipe or variant of a recipe, please:_
-* _Add a new recipe page and link to it here._
-* _Provide a descriptive and unique title._
-* _Include all relevant parameter values and any comments a user would need to reproduce the process._
+If you develop a new recipe, please:
+* Add a new recipe page and link to it here.
+* Provide a descriptive and unique title.
+* Include all relevant parameter values and any comments a user would need to reproduce the process.
+
+If you develop a slight variant on a recipe (same situation/material), just add it to the same page as the original recipe. Add helpful comments to any recipe as necessary.
 
 ***
-
 
 * [[Cutting rings out of aluminum tubing (without gas assist)|cutting-rings-out-of-aluminum-tubing]]
 * 75 µm Polyimide film cutout:
