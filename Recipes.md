@@ -12,3 +12,4 @@ _If you develop a new recipe or variant of a recipe, please:_
 * 75 µm Polyimide film cutout:
     * [[Under galvo|75-µm-Polyimide-film-cutout-under-galvo]]
     * [[Under excimer|75-µm-Polyimide-film-cutout-under-excimer]]
+* [[250 µm PEEK cutout under galvo|250-µm-PEEK-cutout-under-galvo]]
