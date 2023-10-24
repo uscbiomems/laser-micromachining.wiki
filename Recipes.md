@@ -1,4 +1,4 @@
-You may find here a set of parameters for your process, or at least a starting point from which you can develop a recipe for your particular case. 
+Here you may find a set of parameters for your process, or at least a starting point from which you can develop a recipe for your particular case. 
 
 _If you develop a new recipe or variant of a recipe, please:_
 * _Add a new recipe page and link to it here._
