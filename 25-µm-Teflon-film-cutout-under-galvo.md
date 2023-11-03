@@ -1,6 +1,6 @@
 **Material:** 25 µm Teflon film/sheet
 
-# Option 1: IR
+## Option 1: IR
 
 **Laser:** Femto IR (preset 4)
 
@@ -14,7 +14,7 @@
 
 **Reps:** 0
 
-# Option 1: Visible
+## Option 1: Visible
 
 **Laser:** Femto Vis (preset 5)
 
