@@ -14,7 +14,7 @@
 
 **Reps:** 0
 
-### Option 1: Visible
+### Option 2: Visible
 
 **Laser:** Femto Vis (preset 5)
 
