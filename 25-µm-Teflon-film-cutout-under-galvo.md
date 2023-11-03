@@ -1,5 +1,7 @@
 **Material:** 25 µm Teflon film/sheet
 
+Note: Option 1 produces a slightly cleaner cut; option 2 results in some warped edges
+
 ### Option 1: IR
 
 **Laser:** Femto IR (preset 4)
