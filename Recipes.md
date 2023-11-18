@@ -11,6 +11,7 @@ If you develop a slight variant on a recipe (same situation/material), just add 
 
 **Metals**
 
+* [[Cutting rings out of aluminum tubing (with gas assist)|cutting-rings-out-of-aluminum-tubing]]
 * [[Cutting rings out of aluminum tubing (without gas assist)|cutting-rings-out-of-aluminum-tubing]]
 * [[0.2 mm Stainless Steel cutout under galvo|0.2-mm-stainless-steel-cutout-under-galvo]]
 
