@@ -17,5 +17,5 @@ or
 ### 50 µm film:  
 **Speed:** 2  
 **PP Divider:** 15  
-**Power:** 50%  
+**Power:** 60%  
 **Reps:** 1   
