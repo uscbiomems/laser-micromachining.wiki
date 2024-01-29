@@ -23,5 +23,5 @@ If you develop a slight variant on a recipe (same situation/material), just add 
 * 250 µm PEEK cutout 
     * [[Under cutting head|250-µm-PEEK-under-cutting-head]]
     * [[Under galvo|250-µm-PEEK-cutout-under-galvo]]
-* [[10 µm Parylene film cutout under galvo|10-µm-Parylene-film-cutout-under-galvo]]
+* [[Parylene film cutout under galvo|Parylene-film-cutout-under-galvo]]
 * [[25 µm Teflon film cutout under galvo|25-µm-Teflon-film-cutout-under-galvo]]
