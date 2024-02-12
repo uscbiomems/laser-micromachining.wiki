@@ -18,12 +18,14 @@ If you develop a slight variant on a recipe (same situation/material), just add 
 
 **Polymers**
 
-* 50-75 µm Polyimide film cutout:
+* 50-75 µm Polyimide film:
     * [[Under galvo|50‐75-µm-Polyimide-film-cutout-under-galvo]]
     * [[Under excimer|75-µm-Polyimide-film-cutout-under-excimer]]
-* 250 µm PEEK cutout 
+* 250 µm PEEK:
     * [[Under cutting head|250-µm-PEEK-under-cutting-head]]
     * [[Under galvo|250-µm-PEEK-cutout-under-galvo]]
-* [[Parylene film cutout under galvo|Parylene-film-cutout-under-galvo]]
+* 10-20 µm Parylene:
+    * [[Under galvo|Parylene-film-cutout-under-galvo]]
+    * [[Under excimer|Parylene-film-cutout-under-excimer]]
 * [[25 µm Teflon film cutout under galvo|25-µm-Teflon-film-cutout-under-galvo]]
 * [[100 µm PET (Mylar) cutout under galvo|100-µm-PET-(Mylar)-cutout-under-galvo]]
