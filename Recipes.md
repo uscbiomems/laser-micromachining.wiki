@@ -18,8 +18,9 @@ If you develop a slight variant on a recipe (same situation/material), just add 
     * [[0.2 mm Stainless Steel cutout under galvo|0.2-mm-stainless-steel-cutout-under-galvo]]
     * [[76 µm Stainless Steel cutout under galvo|76um-steel-cutout-under-galvo]]
 * Gold
-    * [[200 nm Gold film ablation|Gold-film-ablation-under-galvo]]
+    * [[200 nm film ablation under galvo|Gold-film-ablation-under-galvo]]
 * Silicon
+    * [[Under cutting head|Silicon-cutout-under-cutting-head]]
 
 **Polymers**
 
