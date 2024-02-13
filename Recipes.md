@@ -11,14 +11,14 @@ If you develop a slight variant on a recipe (same situation/material), just add 
 
 **Metals**
 
-* Aluminum
+* Aluminum:
     * [[Cutting rings out of aluminum tubing (with gas assist)|cutting-rings-out-of-aluminum-tubing]]
     * [[Cutting rings out of aluminum tubing (without gas assist)|cutting-rings-out-of-aluminum-tubing]]
-* Gold
+* Gold:
     * [[200 nm film ablation (galvo)|Gold-film-ablation-under-galvo]]
-* Silicon
+* Silicon:
     * [[500 µm (cutting head)|Silicon-cutout-under-cutting-head]]
-* Stainless Steel
+* Stainless Steel:
     * [[0.2 mm (galvo)|0.2-mm-stainless-steel-cutout-under-galvo]]
     * [[76 µm (galvo)|76um-steel-cutout-under-galvo]]
 
