@@ -10,4 +10,6 @@
 
 **PP Divider:** 1
 
-**Reps:** 2 for 50 um, 6 for 100 um; move focus down 20 um with each cut for straighter sidewalls
+**Reps:** 2 for 50 um, 5 for 100 um
+
+move focus down 20 um into material with each cut for straighter sidewalls
